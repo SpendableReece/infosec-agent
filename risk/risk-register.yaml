@@ -1,0 +1,40 @@
+# =============================================================================
+# Risk Register — ISO 27001:2022 Clause 6.1.2
+# =============================================================================
+# Add risks via the agent's risk assessment workflow. Each risk should also
+# have a corresponding markdown assessment in risk/assessments/.
+# =============================================================================
+
+metadata:
+  matrix: "5x5 (Likelihood × Impact)"
+  thresholds:
+    low_max: 6
+    medium_max: 12
+    high_max: 19
+    # 20-25 = Critical
+  last_review: ""
+  reviewer: ""
+
+risks: []
+  # Example schema (delete this comment block once you have real risks):
+  #
+  # - risk_id: "RISK-2026-001"
+  #   title: "Unauthorised access via compromised SSO credentials"
+  #   description: "Attacker phishes an admin and bypasses MFA via session theft"
+  #   category: "technical"
+  #   asset: "Identity provider / AWS IAM Identity Center"
+  #   threat: "Credential phishing + session token theft"
+  #   vulnerability: "Reliance on push-based MFA prone to fatigue attacks"
+  #   likelihood: 3
+  #   impact: 4
+  #   inherent_risk_score: 12
+  #   existing_controls: ["A.5.17", "A.8.5", "A.6.3"]
+  #   residual_likelihood: 2
+  #   residual_impact: 4
+  #   residual_risk_score: 8
+  #   treatment: "mitigate"
+  #   treatment_plan: "Roll out phishing-resistant FIDO2 keys for admins"
+  #   risk_owner: "CTO"
+  #   status: "treating"
+  #   created_date: "2026-01-15"
+  #   review_date: "2026-07-15"

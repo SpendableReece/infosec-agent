@@ -1,0 +1,145 @@
+# =============================================================================
+# Example organization.yaml — fictional company "Northwind Cloud"
+# =============================================================================
+# This file is illustrative ONLY. Do not use these values for a real ISMS.
+# Copy this file to config/organization.yaml as a starting point and replace
+# every value with your real data.
+# =============================================================================
+
+organization:
+  legal_name: "Northwind Cloud Pty Ltd"
+  trading_name: "Northwind"
+  jurisdiction: "Australia (NSW)"
+  applicable_regulations:
+    - "Australian Privacy Act 1988 (Cth) — APPs"
+    - "Notifiable Data Breaches scheme"
+    - "GDPR (for EU customers, where applicable)"
+  business_description: "B2B SaaS providing inventory analytics for mid-market retailers."
+  website: "https://example.invalid"
+
+isms:
+  scope_statement: "The ISMS covers all information processing activities in support of the Northwind Cloud SaaS platform, including in-house development, AWS infrastructure operations, and customer support."
+  exclusions:
+    - "No owned or leased physical premises (remote-first); A.7 controls limited to A.7.7 and A.7.14."
+    - "No outsourced development (A.8.30 N/A)."
+  certification_target_date: "2027-Q1"
+  current_stage: "implementation"
+
+roles:
+  ceo:
+    title: "Chief Executive Officer"
+    holder_name: "A. Founder"
+    holder_email: "ceo@example.invalid"
+  ciso:
+    title: "Chief Information Security Officer"
+    holder_name: "B. Security"
+    holder_email: "ciso@example.invalid"
+  cto:
+    title: "Chief Technology Officer"
+    holder_name: "C. Engineer"
+    holder_email: "cto@example.invalid"
+  coo:
+    title: "Chief Operating Officer"
+    holder_name: "D. Operator"
+    holder_email: "coo@example.invalid"
+  dpo:
+    title: "Data Protection Officer (function held by CISO)"
+    holder_name: "B. Security"
+    holder_email: "dpo@example.invalid"
+  it_admin:
+    title: "IT / Workspace Administrator"
+    holder_name: "E. Admin"
+    holder_email: "it@example.invalid"
+
+staff:
+  - name: "A. Founder"
+    role: "CEO"
+    email: "ceo@example.invalid"
+    start_date: "2024-01-01"
+    employment_type: "employee"
+  - name: "B. Security"
+    role: "CISO"
+    email: "ciso@example.invalid"
+    start_date: "2024-03-01"
+    employment_type: "employee"
+  - name: "C. Engineer"
+    role: "CTO"
+    email: "cto@example.invalid"
+    start_date: "2024-01-01"
+    employment_type: "employee"
+  - name: "D. Operator"
+    role: "COO"
+    email: "coo@example.invalid"
+    start_date: "2024-06-01"
+    employment_type: "employee"
+  - name: "E. Admin"
+    role: "IT Admin"
+    email: "it@example.invalid"
+    start_date: "2024-09-01"
+    employment_type: "employee"
+  - name: "F. Engineer"
+    role: "Senior Software Engineer"
+    email: "f.engineer@example.invalid"
+    start_date: "2025-02-01"
+    employment_type: "employee"
+
+systems:
+  identity_provider: "Google Workspace"
+  source_control: "GitHub"
+  ci_cd: "GitHub Actions"
+  ticketing: "Linear"
+  documentation: "Notion"
+  password_manager: "1Password"
+  monitoring: "Datadog + CloudWatch"
+  endpoint_management: "Google Workspace device management"
+  email: "Google Workspace Gmail"
+  customer_data_stores:
+    - "RDS PostgreSQL (prod)"
+    - "S3 customer-uploads bucket (prod)"
+
+aws:
+  primary_region: "ap-southeast-2"
+  secondary_region: "us-east-1"
+  account_aliases:
+    - alias: "northwind-prod"
+      purpose: "production workloads"
+    - alias: "northwind-staging"
+      purpose: "pre-production / QA"
+    - alias: "northwind-shared"
+      purpose: "logging archive, identity, security tools"
+  organization_management: "AWS Organizations + Control Tower"
+  identity_center_enabled: true
+  guardduty_enabled: true
+  security_hub_enabled: true
+  cloudtrail_organization_trail: true
+
+risk_appetite:
+  matrix_thresholds:
+    low_max: 6
+    medium_max: 12
+    high_max: 19
+  treatment_due_dates:
+    critical_days: 14
+    high_days: 60
+    medium_days: 180
+    low_days: 365
+
+cadences:
+  policy_review_months: 12
+  risk_register_review_months: 6
+  access_review_months: 3
+  management_review_months: 6
+  internal_audit_months: 12
+  bcp_test_months: 12
+  awareness_training_months: 12
+  evidence_collection_months: 3
+
+classification_scheme:
+  - level: "public"
+    description: "Approved for public release (marketing site, open docs)"
+  - level: "internal"
+    description: "For staff and contractors under NDA"
+  - level: "confidential"
+    description: "Restricted — disclose on need-to-know (financials, contracts)"
+  - level: "restricted"
+    description: "Highest sensitivity (customer data, secrets, security findings)"

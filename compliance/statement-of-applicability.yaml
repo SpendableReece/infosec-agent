@@ -1,0 +1,36 @@
+# =============================================================================
+# Statement of Applicability (SoA) — ISO 27001:2022
+# =============================================================================
+# The SoA records which Annex A controls apply, why, and how. Defaults below
+# match a remote-first AWS-hosted SaaS organization. Adjust during onboarding
+# to reflect the actual scope captured in config/organization.yaml.
+#
+# inclusion_reason values: legal | contractual | risk | business
+# =============================================================================
+
+metadata:
+  organization: ""               # populated from config/organization.yaml
+  version: "1.0"
+  status: "draft"                # draft | review | approved
+  approved_by: ""                # role
+  approval_date: ""
+  next_review_date: ""
+  scope_summary: ""              # filled during onboarding
+
+summary:
+  total_controls: 93
+  applicable: 80                 # default for remote-first AWS SaaS
+  not_applicable: 13             # most A.7 + A.8.30
+  notes: "Counts will update once onboarding tailors the matrix."
+
+controls:
+  # The SoA mirrors iso27001-control-matrix.yaml at a higher level. The matrix
+  # is the working document; the SoA is the auditor-facing summary.
+  #
+  # During onboarding the agent will populate this file from the matrix. Each
+  # entry records:
+  #   control_id, applicable (bool), inclusion_reason (or exclusion_reason),
+  #   implementation_summary, policies, evidence.
+  #
+  # Run: python scripts/generate_soa.py to refresh from the matrix.
+  []

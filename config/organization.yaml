@@ -1,0 +1,140 @@
+# =============================================================================
+# Organization Configuration — Virtual CISO Agent
+# =============================================================================
+# Fill in this file before running the agent. Every value here becomes the
+# authoritative source for company-specific facts in policies, evidence, and
+# audit records. The agent will refuse to fabricate names or systems and will
+# ask you for anything missing.
+#
+# Tip: keep this file under version control; do NOT commit secrets, API keys,
+# AWS account numbers (use account aliases), or customer data here.
+# =============================================================================
+
+organization:
+  legal_name: ""                # e.g. "Acme Software Pty Ltd"
+  trading_name: ""              # e.g. "Acme"
+  jurisdiction: ""              # e.g. "Australia (NSW)"
+  applicable_regulations: []    # e.g. ["Australian Privacy Act 1988", "GDPR (EU customers)"]
+  business_description: ""      # 1–2 sentences for the ISMS scope statement
+  website: ""
+
+isms:
+  scope_statement: ""           # Filled in during onboarding (referenced in A.4 / Clause 4.3)
+  exclusions: []                # E.g. ["physical office controls (no premises)"]
+  certification_target_date: "" # e.g. "2027-Q1"
+  current_stage: "implementation"   # implementation | internal-audit | external-stage-1 | external-stage-2 | certified | surveillance
+
+# -----------------------------------------------------------------------------
+# Roles — the agent prefers ROLES in policies, not personal names. Map roles to
+# people here. If a role is shared, list multiple people and note the split in
+# `notes`.
+# -----------------------------------------------------------------------------
+roles:
+  ceo:
+    title: "Chief Executive Officer"
+    holder_name: ""
+    holder_email: ""
+  ciso:
+    title: "Chief Information Security Officer"
+    holder_name: ""
+    holder_email: ""
+  cto:
+    title: "Chief Technology Officer"
+    holder_name: ""
+    holder_email: ""
+  coo:
+    title: "Chief Operating Officer / People Lead"
+    holder_name: ""
+    holder_email: ""
+  dpo:
+    title: "Data Protection Officer"
+    holder_name: ""
+    holder_email: ""
+  it_admin:
+    title: "IT / Workspace Administrator"
+    holder_name: ""
+    holder_email: ""
+
+# -----------------------------------------------------------------------------
+# Staff roster — names entered here are the ONLY names the agent may use in
+# documents. Update this when people join or leave.
+# -----------------------------------------------------------------------------
+staff: []
+  # Example entry (delete and replace):
+  # - name: ""
+  #   role: ""
+  #   email: ""
+  #   start_date: ""
+  #   employment_type: "employee"   # employee | contractor
+
+# -----------------------------------------------------------------------------
+# Cloud and SaaS systems in scope. Use ALIASES, not account numbers.
+# -----------------------------------------------------------------------------
+systems:
+  identity_provider: ""          # e.g. "Google Workspace", "Microsoft Entra ID", "Okta"
+  source_control: ""             # e.g. "GitHub", "GitLab", "Bitbucket"
+  ci_cd: ""                      # e.g. "GitHub Actions", "CircleCI"
+  ticketing: ""                  # e.g. "Jira", "Linear"
+  documentation: ""              # e.g. "Confluence", "Notion"
+  password_manager: ""           # e.g. "1Password", "Bitwarden"
+  monitoring: ""                 # e.g. "Datadog", "CloudWatch + Sentry"
+  endpoint_management: ""        # e.g. "Google Workspace device management", "Kandji"
+  email: ""                      # e.g. "Google Workspace Gmail", "Microsoft 365"
+  customer_data_stores: []       # e.g. ["RDS PostgreSQL (prod)", "S3 (customer uploads)"]
+
+aws:
+  primary_region: ""             # e.g. "ap-southeast-2"
+  secondary_region: ""           # e.g. "us-east-1" (DR / global services)
+  account_aliases:               # Use aliases, NEVER 12-digit account IDs
+    - alias: "prod"
+      purpose: "production workloads"
+    - alias: "staging"
+      purpose: "pre-production"
+    - alias: "shared-services"
+      purpose: "logging, identity, security"
+  organization_management: ""    # e.g. "AWS Organizations with control tower"
+  identity_center_enabled: false
+  guardduty_enabled: false
+  security_hub_enabled: false
+  cloudtrail_organization_trail: false
+
+# -----------------------------------------------------------------------------
+# Risk appetite — feeds the 5×5 risk matrix thresholds.
+# -----------------------------------------------------------------------------
+risk_appetite:
+  matrix_thresholds:
+    low_max: 6        # 1–6 = Low (accept)
+    medium_max: 12    # 7–12 = Medium (monitor)
+    high_max: 19      # 13–19 = High (treat)
+    # 20–25 = Critical (immediate action)
+  treatment_due_dates:
+    critical_days: 14
+    high_days: 60
+    medium_days: 180
+    low_days: 365
+
+# -----------------------------------------------------------------------------
+# Review and audit cadences (in months unless stated)
+# -----------------------------------------------------------------------------
+cadences:
+  policy_review_months: 12
+  risk_register_review_months: 6
+  access_review_months: 3
+  management_review_months: 6
+  internal_audit_months: 12
+  bcp_test_months: 12
+  awareness_training_months: 12
+  evidence_collection_months: 3
+
+# -----------------------------------------------------------------------------
+# Document classification scheme (referenced by A.5.12)
+# -----------------------------------------------------------------------------
+classification_scheme:
+  - level: "public"
+    description: "Approved for public release"
+  - level: "internal"
+    description: "For staff and contractors under NDA"
+  - level: "confidential"
+    description: "Restricted — disclose on need-to-know"
+  - level: "restricted"
+    description: "Highest sensitivity (customer data, secrets)"

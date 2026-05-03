@@ -1,0 +1,29 @@
+# =============================================================================
+# Incident Log — ISO 27001:2022 A.5.24–A.5.28
+# =============================================================================
+# Auto-incremented log of all reported security events and incidents. Each
+# entry should also have a corresponding directory at
+# incidents/reports/INC-YYYY-NNN/ containing the incident report and any PIR.
+# =============================================================================
+
+metadata:
+  last_id: 0
+  last_review: ""
+
+incidents: []
+  # Example schema:
+  #
+  # - incident_id: "INC-2026-001"
+  #   title: "Phishing email reported by staff member"
+  #   severity: "P3"
+  #   status: "closed"
+  #   reported_date: "2026-02-14T09:12:00Z"
+  #   reported_by: "Staff Member (role)"
+  #   assigned_to: "CISO"
+  #   category: "phishing"
+  #   affected_systems: []
+  #   containment_date: "2026-02-14T09:25:00Z"
+  #   resolution_date: "2026-02-14T11:00:00Z"
+  #   root_cause: "Targeted phishing campaign; user did not click"
+  #   lessons_learned: "Reinforce reporting channel in monthly awareness comms"
+  #   post_incident_review_date: "2026-02-21"

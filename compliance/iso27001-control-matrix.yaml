@@ -1,0 +1,963 @@
+# =============================================================================
+# ISO 27001:2022 Annex A Control Matrix
+# =============================================================================
+# Master mapping for all 93 Annex A controls. Defaults assume a remote-first,
+# AWS-hosted SaaS organization with no owned premises and no outsourced
+# development. Override `applicable` and `justification` during onboarding to
+# reflect the actual organization (set in config/organization.yaml).
+#
+# Status values:
+#   implemented | partially_implemented | not_implemented | not_applicable
+# =============================================================================
+
+metadata:
+  framework: "ISO/IEC 27001:2022"
+  total_controls: 93
+  last_full_review: ""
+  notes: "Defaults reflect remote-first AWS SaaS. Update during onboarding."
+
+controls:
+  # ===========================================================================
+  # A.5 — Organisational Controls (37)
+  # ===========================================================================
+  - control_id: "A.5.1"
+    control_name: "Policies for information security"
+    domain: "organizational"
+    applicable: true
+    justification: "Required to establish the ISMS"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CISO"
+    last_assessed: ""
+    notes: ""
+
+  - control_id: "A.5.2"
+    control_name: "Information security roles and responsibilities"
+    domain: "organizational"
+    applicable: true
+    justification: "Required to assign ownership"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CISO"
+    last_assessed: ""
+
+  - control_id: "A.5.3"
+    control_name: "Segregation of duties"
+    domain: "organizational"
+    applicable: true
+    justification: "Required; compensating controls used in small teams"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CISO"
+
+  - control_id: "A.5.4"
+    control_name: "Management responsibilities"
+    domain: "organizational"
+    applicable: true
+    justification: "Required by Clause 5.1"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CEO"
+
+  - control_id: "A.5.5"
+    control_name: "Contact with authorities"
+    domain: "organizational"
+    applicable: true
+    justification: "Required for breach notification readiness"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CISO"
+
+  - control_id: "A.5.6"
+    control_name: "Contact with special interest groups"
+    domain: "organizational"
+    applicable: true
+    justification: "Threat intelligence and best-practice exchange"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CISO"
+
+  - control_id: "A.5.7"
+    control_name: "Threat intelligence"
+    domain: "organizational"
+    applicable: true
+    justification: "Required for risk-informed decisions"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CISO"
+
+  - control_id: "A.5.8"
+    control_name: "Information security in project management"
+    domain: "organizational"
+    applicable: true
+    justification: "Security must be considered in projects and product changes"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CTO"
+
+  - control_id: "A.5.9"
+    control_name: "Inventory of information and other associated assets"
+    domain: "organizational"
+    applicable: true
+    justification: "Required to scope the ISMS"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CISO"
+
+  - control_id: "A.5.10"
+    control_name: "Acceptable use of information and other associated assets"
+    domain: "organizational"
+    applicable: true
+    justification: "Required to govern user behaviour"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CISO"
+
+  - control_id: "A.5.11"
+    control_name: "Return of assets"
+    domain: "organizational"
+    applicable: true
+    justification: "Required at offboarding"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "IT Admin"
+
+  - control_id: "A.5.12"
+    control_name: "Classification of information"
+    domain: "organizational"
+    applicable: true
+    justification: "Required for data handling decisions"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CISO"
+
+  - control_id: "A.5.13"
+    control_name: "Labelling of information"
+    domain: "organizational"
+    applicable: true
+    justification: "Supports classification scheme"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CISO"
+
+  - control_id: "A.5.14"
+    control_name: "Information transfer"
+    domain: "organizational"
+    applicable: true
+    justification: "Required to protect data in transit between parties"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CISO"
+
+  - control_id: "A.5.15"
+    control_name: "Access control"
+    domain: "organizational"
+    applicable: true
+    justification: "Required to protect information assets"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CTO"
+
+  - control_id: "A.5.16"
+    control_name: "Identity management"
+    domain: "organizational"
+    applicable: true
+    justification: "Required for unique attribution of access"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "IT Admin"
+
+  - control_id: "A.5.17"
+    control_name: "Authentication information"
+    domain: "organizational"
+    applicable: true
+    justification: "Required to protect credentials and MFA secrets"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "IT Admin"
+
+  - control_id: "A.5.18"
+    control_name: "Access rights"
+    domain: "organizational"
+    applicable: true
+    justification: "Required for periodic access reviews"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CISO"
+
+  - control_id: "A.5.19"
+    control_name: "Information security in supplier relationships"
+    domain: "organizational"
+    applicable: true
+    justification: "SaaS supply chain (cloud, identity, monitoring)"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CISO"
+
+  - control_id: "A.5.20"
+    control_name: "Addressing information security within supplier agreements"
+    domain: "organizational"
+    applicable: true
+    justification: "Contractual security requirements with suppliers"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CISO"
+
+  - control_id: "A.5.21"
+    control_name: "Managing information security in the ICT supply chain"
+    domain: "organizational"
+    applicable: true
+    justification: "Software supply chain risk (open source, build pipelines)"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CTO"
+
+  - control_id: "A.5.22"
+    control_name: "Monitoring, review and change management of supplier services"
+    domain: "organizational"
+    applicable: true
+    justification: "Ongoing supplier oversight"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CISO"
+
+  - control_id: "A.5.23"
+    control_name: "Information security for use of cloud services"
+    domain: "organizational"
+    applicable: true
+    justification: "All infrastructure on AWS"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CTO"
+
+  - control_id: "A.5.24"
+    control_name: "Information security incident management planning and preparation"
+    domain: "organizational"
+    applicable: true
+    justification: "Required for incident readiness"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CISO"
+
+  - control_id: "A.5.25"
+    control_name: "Assessment and decision on information security events"
+    domain: "organizational"
+    applicable: true
+    justification: "Triage of events into incidents"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CISO"
+
+  - control_id: "A.5.26"
+    control_name: "Response to information security incidents"
+    domain: "organizational"
+    applicable: true
+    justification: "Required for incident handling"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CISO"
+
+  - control_id: "A.5.27"
+    control_name: "Learning from information security incidents"
+    domain: "organizational"
+    applicable: true
+    justification: "Post-incident reviews and continual improvement"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CISO"
+
+  - control_id: "A.5.28"
+    control_name: "Collection of evidence"
+    domain: "organizational"
+    applicable: true
+    justification: "Required for forensic readiness and disputes"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CISO"
+
+  - control_id: "A.5.29"
+    control_name: "Information security during disruption"
+    domain: "organizational"
+    applicable: true
+    justification: "Continuity of security controls during disruption"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CTO"
+
+  - control_id: "A.5.30"
+    control_name: "ICT readiness for business continuity"
+    domain: "organizational"
+    applicable: true
+    justification: "AWS multi-AZ / cross-region readiness"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CTO"
+
+  - control_id: "A.5.31"
+    control_name: "Legal, statutory, regulatory and contractual requirements"
+    domain: "organizational"
+    applicable: true
+    justification: "Required to meet privacy and data protection law"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CISO"
+
+  - control_id: "A.5.32"
+    control_name: "Intellectual property rights"
+    domain: "organizational"
+    applicable: true
+    justification: "Software licensing and IP protection"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CTO"
+
+  - control_id: "A.5.33"
+    control_name: "Protection of records"
+    domain: "organizational"
+    applicable: true
+    justification: "Records retention and integrity"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CISO"
+
+  - control_id: "A.5.34"
+    control_name: "Privacy and protection of PII"
+    domain: "organizational"
+    applicable: true
+    justification: "Customer and employee personal data is processed"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "DPO"
+
+  - control_id: "A.5.35"
+    control_name: "Independent review of information security"
+    domain: "organizational"
+    applicable: true
+    justification: "Required for assurance (internal audit, external audit)"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CISO"
+
+  - control_id: "A.5.36"
+    control_name: "Compliance with policies, rules and standards for information security"
+    domain: "organizational"
+    applicable: true
+    justification: "Required to verify ISMS operation"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CISO"
+
+  - control_id: "A.5.37"
+    control_name: "Documented operating procedures"
+    domain: "organizational"
+    applicable: true
+    justification: "Required to maintain consistent operations"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CTO"
+
+  # ===========================================================================
+  # A.6 — People Controls (8)
+  # ===========================================================================
+  - control_id: "A.6.1"
+    control_name: "Screening"
+    domain: "people"
+    applicable: true
+    justification: "Background checks proportionate to role"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "COO"
+
+  - control_id: "A.6.2"
+    control_name: "Terms and conditions of employment"
+    domain: "people"
+    applicable: true
+    justification: "Information security clauses in contracts"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "COO"
+
+  - control_id: "A.6.3"
+    control_name: "Information security awareness, education and training"
+    domain: "people"
+    applicable: true
+    justification: "Required for all staff"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CISO"
+
+  - control_id: "A.6.4"
+    control_name: "Disciplinary process"
+    domain: "people"
+    applicable: true
+    justification: "Required to enforce policies"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "COO"
+
+  - control_id: "A.6.5"
+    control_name: "Responsibilities after termination or change of employment"
+    domain: "people"
+    applicable: true
+    justification: "Confidentiality obligations persist"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "COO"
+
+  - control_id: "A.6.6"
+    control_name: "Confidentiality or non-disclosure agreements"
+    domain: "people"
+    applicable: true
+    justification: "NDAs for staff and key suppliers"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "COO"
+
+  - control_id: "A.6.7"
+    control_name: "Remote working"
+    domain: "people"
+    applicable: true
+    justification: "Remote-first workforce"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CISO"
+
+  - control_id: "A.6.8"
+    control_name: "Information security event reporting"
+    domain: "people"
+    applicable: true
+    justification: "Required to detect incidents"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CISO"
+
+  # ===========================================================================
+  # A.7 — Physical Controls (14) — most N/A for remote-first orgs
+  # ===========================================================================
+  - control_id: "A.7.1"
+    control_name: "Physical security perimeters"
+    domain: "physical"
+    applicable: false
+    justification: "No owned/leased premises (remote-first). Co-working hot desks treated as untrusted environments."
+    implementation_status: "not_applicable"
+    policies: []
+    evidence: []
+    owner: "CISO"
+
+  - control_id: "A.7.2"
+    control_name: "Physical entry"
+    domain: "physical"
+    applicable: false
+    justification: "No owned/leased premises"
+    implementation_status: "not_applicable"
+    policies: []
+    evidence: []
+    owner: "CISO"
+
+  - control_id: "A.7.3"
+    control_name: "Securing offices, rooms and facilities"
+    domain: "physical"
+    applicable: false
+    justification: "No owned/leased premises"
+    implementation_status: "not_applicable"
+    policies: []
+    evidence: []
+    owner: "CISO"
+
+  - control_id: "A.7.4"
+    control_name: "Physical security monitoring"
+    domain: "physical"
+    applicable: false
+    justification: "No owned/leased premises"
+    implementation_status: "not_applicable"
+    policies: []
+    evidence: []
+    owner: "CISO"
+
+  - control_id: "A.7.5"
+    control_name: "Protecting against physical and environmental threats"
+    domain: "physical"
+    applicable: false
+    justification: "AWS data centres covered under cloud provider's certifications"
+    implementation_status: "not_applicable"
+    policies: []
+    evidence: []
+    owner: "CISO"
+
+  - control_id: "A.7.6"
+    control_name: "Working in secure areas"
+    domain: "physical"
+    applicable: false
+    justification: "No secure areas (no owned premises)"
+    implementation_status: "not_applicable"
+    policies: []
+    evidence: []
+    owner: "CISO"
+
+  - control_id: "A.7.7"
+    control_name: "Clear desk and clear screen"
+    domain: "physical"
+    applicable: true
+    justification: "Applies to remote and co-working environments"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CISO"
+
+  - control_id: "A.7.8"
+    control_name: "Equipment siting and protection"
+    domain: "physical"
+    applicable: false
+    justification: "No owned premises; cloud-hosted infrastructure"
+    implementation_status: "not_applicable"
+    policies: []
+    evidence: []
+    owner: "CISO"
+
+  - control_id: "A.7.9"
+    control_name: "Security of assets off-premises"
+    domain: "physical"
+    applicable: false
+    justification: "All endpoints are off-premises by design; covered under A.6.7 / A.8.1"
+    implementation_status: "not_applicable"
+    policies: []
+    evidence: []
+    owner: "CISO"
+
+  - control_id: "A.7.10"
+    control_name: "Storage media"
+    domain: "physical"
+    applicable: false
+    justification: "No removable media in routine use; cloud-only storage"
+    implementation_status: "not_applicable"
+    policies: []
+    evidence: []
+    owner: "CISO"
+
+  - control_id: "A.7.11"
+    control_name: "Supporting utilities"
+    domain: "physical"
+    applicable: false
+    justification: "AWS-managed"
+    implementation_status: "not_applicable"
+    policies: []
+    evidence: []
+    owner: "CISO"
+
+  - control_id: "A.7.12"
+    control_name: "Cabling security"
+    domain: "physical"
+    applicable: false
+    justification: "AWS-managed"
+    implementation_status: "not_applicable"
+    policies: []
+    evidence: []
+    owner: "CISO"
+
+  - control_id: "A.7.13"
+    control_name: "Equipment maintenance"
+    domain: "physical"
+    applicable: false
+    justification: "Endpoint maintenance covered under A.8.1; AWS for infra"
+    implementation_status: "not_applicable"
+    policies: []
+    evidence: []
+    owner: "CISO"
+
+  - control_id: "A.7.14"
+    control_name: "Secure disposal or re-use of equipment"
+    domain: "physical"
+    applicable: true
+    justification: "Endpoint wipe / disposal procedures still required"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "IT Admin"
+
+  # ===========================================================================
+  # A.8 — Technological Controls (34)
+  # ===========================================================================
+  - control_id: "A.8.1"
+    control_name: "User endpoint devices"
+    domain: "technological"
+    applicable: true
+    justification: "Mix of company-owned and BYOD"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "IT Admin"
+
+  - control_id: "A.8.2"
+    control_name: "Privileged access rights"
+    domain: "technological"
+    applicable: true
+    justification: "AWS admin and source-control admin roles exist"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CTO"
+
+  - control_id: "A.8.3"
+    control_name: "Information access restriction"
+    domain: "technological"
+    applicable: true
+    justification: "Need-to-know enforcement"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CTO"
+
+  - control_id: "A.8.4"
+    control_name: "Access to source code"
+    domain: "technological"
+    applicable: true
+    justification: "Source code is a primary asset"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CTO"
+
+  - control_id: "A.8.5"
+    control_name: "Secure authentication"
+    domain: "technological"
+    applicable: true
+    justification: "MFA, SSO and session control"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "IT Admin"
+
+  - control_id: "A.8.6"
+    control_name: "Capacity management"
+    domain: "technological"
+    applicable: true
+    justification: "Cloud auto-scaling and quota monitoring"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CTO"
+
+  - control_id: "A.8.7"
+    control_name: "Protection against malware"
+    domain: "technological"
+    applicable: true
+    justification: "Endpoint anti-malware + cloud workload protection"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "IT Admin"
+
+  - control_id: "A.8.8"
+    control_name: "Management of technical vulnerabilities"
+    domain: "technological"
+    applicable: true
+    justification: "Dependency, container and infra vuln management"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CTO"
+
+  - control_id: "A.8.9"
+    control_name: "Configuration management"
+    domain: "technological"
+    applicable: true
+    justification: "Infrastructure-as-code and baseline configurations"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CTO"
+
+  - control_id: "A.8.10"
+    control_name: "Information deletion"
+    domain: "technological"
+    applicable: true
+    justification: "Customer data deletion on request and at retention end"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CTO"
+
+  - control_id: "A.8.11"
+    control_name: "Data masking"
+    domain: "technological"
+    applicable: true
+    justification: "Required where production data is reused (e.g., debugging)"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CTO"
+
+  - control_id: "A.8.12"
+    control_name: "Data leakage prevention"
+    domain: "technological"
+    applicable: true
+    justification: "Email DLP, endpoint controls, cloud egress monitoring"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CISO"
+
+  - control_id: "A.8.13"
+    control_name: "Information backup"
+    domain: "technological"
+    applicable: true
+    justification: "AWS Backup / RDS automated backups"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CTO"
+
+  - control_id: "A.8.14"
+    control_name: "Redundancy of information processing facilities"
+    domain: "technological"
+    applicable: true
+    justification: "Multi-AZ / multi-region deployments"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CTO"
+
+  - control_id: "A.8.15"
+    control_name: "Logging"
+    domain: "technological"
+    applicable: true
+    justification: "CloudTrail, application and access logs"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CTO"
+
+  - control_id: "A.8.16"
+    control_name: "Monitoring activities"
+    domain: "technological"
+    applicable: true
+    justification: "GuardDuty / Security Hub / app monitoring"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CTO"
+
+  - control_id: "A.8.17"
+    control_name: "Clock synchronisation"
+    domain: "technological"
+    applicable: true
+    justification: "NTP / AWS Time Sync for log integrity"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CTO"
+
+  - control_id: "A.8.18"
+    control_name: "Use of privileged utility programs"
+    domain: "technological"
+    applicable: true
+    justification: "Restrict and log privileged tooling"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CTO"
+
+  - control_id: "A.8.19"
+    control_name: "Installation of software on operational systems"
+    domain: "technological"
+    applicable: true
+    justification: "Production change control via CI/CD"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CTO"
+
+  - control_id: "A.8.20"
+    control_name: "Networks security"
+    domain: "technological"
+    applicable: true
+    justification: "VPC, security groups, NACLs"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CTO"
+
+  - control_id: "A.8.21"
+    control_name: "Security of network services"
+    domain: "technological"
+    applicable: true
+    justification: "WAF, TLS, managed network services"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CTO"
+
+  - control_id: "A.8.22"
+    control_name: "Segregation of networks"
+    domain: "technological"
+    applicable: true
+    justification: "Account / VPC segmentation between prod and non-prod"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CTO"
+
+  - control_id: "A.8.23"
+    control_name: "Web filtering"
+    domain: "technological"
+    applicable: true
+    justification: "Endpoint browsing protection"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "IT Admin"
+
+  - control_id: "A.8.24"
+    control_name: "Use of cryptography"
+    domain: "technological"
+    applicable: true
+    justification: "TLS in transit, KMS-managed encryption at rest"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CTO"
+
+  - control_id: "A.8.25"
+    control_name: "Secure development life cycle"
+    domain: "technological"
+    applicable: true
+    justification: "In-house development"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CTO"
+
+  - control_id: "A.8.26"
+    control_name: "Application security requirements"
+    domain: "technological"
+    applicable: true
+    justification: "Security in product requirements"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CTO"
+
+  - control_id: "A.8.27"
+    control_name: "Secure system architecture and engineering principles"
+    domain: "technological"
+    applicable: true
+    justification: "Threat-modelled architecture"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CTO"
+
+  - control_id: "A.8.28"
+    control_name: "Secure coding"
+    domain: "technological"
+    applicable: true
+    justification: "Coding standards and SAST"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CTO"
+
+  - control_id: "A.8.29"
+    control_name: "Security testing in development and acceptance"
+    domain: "technological"
+    applicable: true
+    justification: "SAST/DAST, pen testing"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CTO"
+
+  - control_id: "A.8.30"
+    control_name: "Outsourced development"
+    domain: "technological"
+    applicable: false
+    justification: "All development is in-house"
+    implementation_status: "not_applicable"
+    policies: []
+    evidence: []
+    owner: "CTO"
+
+  - control_id: "A.8.31"
+    control_name: "Separation of development, test and production environments"
+    domain: "technological"
+    applicable: true
+    justification: "Distinct AWS accounts / namespaces"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CTO"
+
+  - control_id: "A.8.32"
+    control_name: "Change management"
+    domain: "technological"
+    applicable: true
+    justification: "Code review, CI/CD gates, change records"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CTO"
+
+  - control_id: "A.8.33"
+    control_name: "Test information"
+    domain: "technological"
+    applicable: true
+    justification: "Test data must not contain unmasked production data"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CTO"
+
+  - control_id: "A.8.34"
+    control_name: "Protection of information systems during audit testing"
+    domain: "technological"
+    applicable: true
+    justification: "Controlled audit access procedures"
+    implementation_status: "not_implemented"
+    policies: []
+    evidence: []
+    owner: "CISO"

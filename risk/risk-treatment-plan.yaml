@@ -1,0 +1,30 @@
+# =============================================================================
+# Risk Treatment Plan — ISO 27001:2022 Clause 6.1.3
+# =============================================================================
+# Tracks treatment decisions for each risk in risk-register.yaml. Update as
+# treatments progress.
+# =============================================================================
+
+metadata:
+  last_review: ""
+  reviewer: ""
+
+treatments: []
+  # Example schema:
+  #
+  # - risk_id: "RISK-2026-001"
+  #   treatment_option: "mitigate"
+  #   selected_controls: ["A.5.17", "A.8.5"]
+  #   actions:
+  #     - action: "Procure FIDO2 security keys for all administrators"
+  #       owner: "IT Admin"
+  #       due_date: "2026-03-31"
+  #       status: "in_progress"   # planned | in_progress | complete | overdue
+  #     - action: "Update Authentication Policy to mandate phishing-resistant MFA for admins"
+  #       owner: "CISO"
+  #       due_date: "2026-02-28"
+  #       status: "complete"
+  #   approval:
+  #     approver: "CEO"
+  #     approval_date: ""
+  #   residual_risk_accepted: false

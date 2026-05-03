@@ -1,0 +1,56 @@
+# =============================================================================
+# Virtual CISO Agent — .gitignore
+# =============================================================================
+# Defaults that prevent accidental commits of secrets, evidence, and personal
+# data. Tailor as needed.
+# =============================================================================
+
+# Secrets and credentials
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+credentials.json
+*.credentials
+secrets/
+**/secrets/
+
+# AWS / cloud
+.aws/
+aws-credentials
+.terraform/
+*.tfstate
+*.tfstate.backup
+
+# Local working copies of sensitive evidence (raw exports)
+evidence/**/raw/
+evidence/**/private/
+evidence/**/*.csv
+evidence/**/*.xlsx
+evidence/**/*.zip
+
+# Personal IDE / OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+
+# Python (validation scripts)
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Build / output
+output/
+dist/
+build/
+*.pdf
+
+# Memory / private notes the agent might leave behind
+memory/
+.claude/
